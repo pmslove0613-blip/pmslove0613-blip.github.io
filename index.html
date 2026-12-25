@@ -4,11 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>황금홈케어 · 특수청소·유품정리·입주청소 전문</title>
+  <link rel="canonical" href="https://goldenhomecare.co.kr/" />
   <meta name="description" content="황금홈케어 - 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
   <meta name="keywords" content="황금홈케어, 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="황금홈케어" />
+  <meta property="og:url" content="https://goldenhomecare.co.kr/" />
   <meta property="og:title" content="황금홈케어 · 특수청소·유품정리·입주청소 전문" />
   <meta property="og:description" content="주거·유품 정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 특수청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
   <meta property="og:locale" content="ko_KR" />
@@ -18,6 +20,7 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "황금홈케어",
+    "url": "https://goldenhomecare.co.kr/",
     "description": "특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문 청소 업체",
     "telephone": "010-8120-1031",
     "faxNumber": "050-8934-1031",
@@ -993,6 +996,12 @@
     const resultBox = document.getElementById('quoteResult');
     const summaryEl = document.getElementById('quoteSummary');
 
+    // 일부 브라우저(시크릿 모드 등)에서 localStorage가 막혀 있어도 페이지가 깨지지 않도록 보호
+    const store = {
+      get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+      set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+    };
+
     function syncService(name) {
       serviceSelect.value = name;
       serviceCards.forEach(c => {
@@ -1003,23 +1012,23 @@
     serviceCards.forEach(card => {
       card.addEventListener('click', () => {
         syncService(card.dataset.service);
-        localStorage.setItem('selected_service', card.dataset.service);
+        store.set('selected_service', card.dataset.service);
       });
     });
 
     document.querySelectorAll('.kw-chip').forEach(chip => {
       chip.addEventListener('click', () => {
         syncService(chip.dataset.service);
-        localStorage.setItem('selected_service', chip.dataset.service);
+        store.set('selected_service', chip.dataset.service);
       });
     });
 
     serviceSelect.addEventListener('change', () => {
       syncService(serviceSelect.value);
-      localStorage.setItem('selected_service', serviceSelect.value);
+      store.set('selected_service', serviceSelect.value);
     });
 
-    const savedService = localStorage.getItem('selected_service');
+    const savedService = store.get('selected_service');
     if (savedService) syncService(savedService);
 
     form.addEventListener('submit', (e) => {
@@ -1031,7 +1040,7 @@
       const note = document.getElementById('noteInput').value.trim();
 
       const payload = { service, size, region, phone, note, at: new Date().toISOString() };
-      localStorage.setItem('last_quote_draft', JSON.stringify(payload));
+      store.set('last_quote_draft', JSON.stringify(payload));
 
       summaryEl.textContent = `${service} · ${size} · ${region} (${phone})`;
       resultBox.classList.add('show');
