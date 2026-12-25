@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>황금홈케어 · 특수청소·유품정리·입주청소 전문</title>
+  <meta name="description" content="황금홈케어 - 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
+  <meta name="keywords" content="황금홈케어, 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="황금홈케어" />
+  <meta property="og:title" content="황금홈케어 · 특수청소·유품정리·입주청소 전문" />
+  <meta property="og:description" content="주거·유품 정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 특수청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "황금홈케어",
+    "description": "특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문 청소 업체",
+    "telephone": "010-8120-1031",
+    "faxNumber": "050-8934-1031",
+    "founder": { "@type": "Person", "name": "박명수" },
+    "knowsAbout": ["특수청소", "유품정리", "빈집정리", "쓰레기집청소", "폐기물처리", "입주청소", "이사청소", "상가청소", "준공청소", "업소용주방청소"]
+  }
+  </script>
+  <style>
+    /*
+      Design Exploration (own-look):
+      1. Sunlit tiled bathroom / porcelain sink: crisp white ceramic, chrome gleam, clear water blue.
+      2. Freshly laundered hotel linen: warm ivory cotton, crisp crease, soft slate typography.
+      3. Precision inspection clipboard: deep navy uniform, clean checklist grid, sky-blue seal.
+      Chosen look: Sunlit porcelain & deep navy uniform — pure ceramic white (#FFFFFF / #F4F8FB) ground
+      with authoritative deep navy (#0F2942) typography and clear sky-aqua (#0284C7) accents,
+      conveying spotless cleanliness and rock-solid reliability.
+    */
+    :root {
+      --bg: #F4F8FB;
+      --surface: #FFFFFF;
+      --surface-soft: #EBF3F9;
+      --ink: #0F2942;
+      --ink-muted: #475569;
+      --accent: #0284C7;
+      --accent-dark: #0369A1;
+      --accent-soft: #E0F2FE;
+      --border: #DCE6F0;
+      --success: #0D9488;
+      --radius: 16px;
+      --shadow: 0 8px 24px rgba(15, 41, 66, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B1622;
+        --surface: #122131;
+        --surface-soft: #182C40;
+        --ink: #F1F5F9;
+        --ink-muted: #94A3B8;
+        --accent: #38BDF8;
+        --accent-dark: #0EA5E9;
+        --accent-soft: rgba(56, 189, 248, 0.14);
+        --border: #23394F;
+        --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 18px calc(36px + env(safe-area-inset-bottom));
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0 12px;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 4px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .call-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 14px;
+      min-height: 44px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      box-shadow: var(--shadow);
+      transition: transform 0.12s ease;
+    }
+
+    .call-pill:active {
+      transform: scale(0.97);
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 760px) {
+      .hero {
+        grid-template-columns: 1.05fr 0.95fr;
+        align-items: stretch;
+      }
+    }
+
+    .hero-copy {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+
+    @media (min-width: 760px) {
+      .hero-copy {
+        padding: 40px 36px;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 4.5vw, 36px);
+      line-height: 1.25;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0 0 22px;
+      color: var(--ink-muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      flex: 1 1 170px;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+      background: var(--accent-dark);
+    }
+
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      flex: 1 1 140px;
+    }
+
+    .btn-secondary:active {
+      transform: scale(0.98);
+    }
+
+    .hero-media {
+      position: relative;
+      min-height: 230px;
+      background: var(--surface-soft);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Section */
+    section {
+      margin-top: 28px;
+    }
+
+    .section-head {
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 4px;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    /* Trust pillars */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 700px) {
+      .trust-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .trust-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      margin-bottom: 12px;
+    }
+
+    .trust-card h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .trust-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Services */
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--ink);
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-height: 44px;
+      transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
+    }
+
+    .service-card:active {
+      transform: scale(0.99);
+    }
+
+    .service-card.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .service-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 17px;
+    }
+
+    .service-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .service-desc {
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Work Cases Gallery */
+    .cases-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 700px) {
+      .cases-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .case-media {
+      aspect-ratio: 4 / 3;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    .case-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .case-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .case-tag {
+      align-self: flex-start;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .case-body h3 {
+      margin: 2px 0 0;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .case-body p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Before & After Compare */
+    .ba-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .ba-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .ba-item {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--surface-soft);
+    }
+
+    .ba-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #fff;
+      background: rgba(15, 41, 66, 0.78);
+      backdrop-filter: blur(4px);
+    }
+
+    .ba-label.after {
+      background: var(--accent);
+    }
+
+    /* Team / Process */
+    .split-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 740px) {
+      .split-panel {
+        grid-template-columns: 0.9fr 1.1fr;
+      }
+    }
+
+    .split-media img {
+      width: 100%;
+      height: 100%;
+      min-height: 220px;
+      max-height: 360px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .split-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .steps {
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .steps li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Quote Form */
+    .quote-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 15px;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .quote-result {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      display: none;
+    }
+
+    .quote-result.show {
+      display: block;
+    }
+
+    .quote-result strong {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+
+    /* Keyword strip */
+    .kw-strip {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .kw-strip-label {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-right: 2px;
+    }
+
+    .kw-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.12s ease;
+    }
+
+    .kw-chip:active {
+      transform: scale(0.97);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .kw-chip {
+        color: var(--accent);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">
+          <img src="logo.png" alt="황금홈케어 로고" />
+        </div>
+        <span>황금홈케어</span>
+      </div>
+      <a class="call-pill" href="tel:010-8120-1031">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        010-8120-1031
+      </a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="hero-badge">100% 직영팀 책임 시공 · 친환경 세제</span>
+        <h1>보이지 않는 곳까지,<br>내 집처럼 깨끗하게</h1>
+        <p>하청 없이 직접 교육받은 전문 팀이 방문합니다. 꼼꼼한 현장 검수와 사후 AS까지, 믿고 맡길 수 있는 청소의 기준을 약속드립니다.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#quote">무료 견적 문의하기</a>
+          <a class="btn-secondary" href="tel:010-8120-1031">바로 전화 상담</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="hero.png" alt="햇살이 드는 깨끗하게 청소된 거실 공간" />
+      </div>
+    </section>
+
+    <nav class="kw-strip" aria-label="주요 청소 서비스 키워드">
+      <span class="kw-strip-label">주요 청소 서비스</span>
+      <a class="kw-chip" href="#quote" data-service="업소 주방·특수 청소">특수청소</a>
+      <a class="kw-chip" href="#quote" data-service="주거·유품 정리">유품정리</a>
+      <a class="kw-chip" href="#quote" data-service="주거·유품 정리">빈집정리</a>
+      <a class="kw-chip" href="#quote" data-service="주거·유품 정리">쓰레기집청소</a>
+      <a class="kw-chip" href="#quote" data-service="폐기물 수거·반출">폐기물처리</a>
+      <a class="kw-chip" href="#quote" data-service="입주·상가·준공 청소">입주청소</a>
+      <a class="kw-chip" href="#quote" data-service="입주·상가·준공 청소">이사청소</a>
+      <a class="kw-chip" href="#quote" data-service="입주·상가·준공 청소">상가청소</a>
+      <a class="kw-chip" href="#quote" data-service="입주·상가·준공 청소">준공청소</a>
+      <a class="kw-chip" href="#quote" data-service="업소 주방·특수 청소">업소용주방청소</a>
+    </nav>
+
+    <section>
+      <div class="section-head">
+        <h2>황금 홈케어를 믿고 맡기는 이유</h2>
+        <p>단 한 번의 시공도 정직한 과정으로 완성합니다.</p>
+      </div>
+      <div class="trust-grid">
+        <article class="trust-card">
+          <div class="trust-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>100% 직영 전문팀 운영</h3>
+          <p>외주 하청 없이 본사 소속 전문 팀장이 직접 현장을 책임지고, 마감 검수까지 꼼꼼히 확인합니다.</p>
+        </article>
+        <article class="trust-card">
+          <div class="trust-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+            </svg>
+          </div>
+          <h3>친환경 인증 약품 사용</h3>
+          <p>아이와 반려동물이 있는 공간에도 안심할 수 있도록 검증된 친환경 세제와 고온 스팀 장비를 사용합니다.</p>
+        </article>
+        <article class="trust-card">
+          <div class="trust-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>현장 검수 후 100% AS 보장</h3>
+          <p>청소 완료 후 고객님과 함께 구석구석 확인하며, 미흡한 부분이 발견되면 즉시 무상 보완해 드립니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>전문 서비스 안내</h2>
+        <p>원하시는 서비스를 누르시면 아래 견적 문의에 바로 선택됩니다.</p>
+      </div>
+      <div class="service-grid" id="services">
+        <button type="button" class="service-card active" data-service="주거·유품 정리">
+          <div class="service-top">
+            <span>주거 · 유품 정리</span>
+            <span class="service-tag">전문팀 직영</span>
+          </div>
+          <span class="service-desc">유품정리·빈집정리·쓰레기집청소까지, 가정집·빈집 정리와 귀중품 분류 및 의류·집기 깔끔 정돈</span>
+        </button>
+        <button type="button" class="service-card" data-service="폐기물 수거·반출">
+          <div class="service-top">
+            <span>폐기물 수거 · 반출</span>
+            <span class="service-tag">트럭 보유</span>
+          </div>
+          <span class="service-desc">폐기물처리 전문, 대형 가구·생활 폐기물 신속 반출, 대량 마대 작업 및 합법 처리</span>
+        </button>
+        <button type="button" class="service-card" data-service="업소 주방·특수 청소">
+          <div class="service-top">
+            <span>업소 주방 · 특수 청소</span>
+            <span class="service-tag">고압 세척</span>
+          </div>
+          <span class="service-desc">특수청소·업소용주방청소, 업소용 화구·후드 기름때 집중 제거, 묵은 찌든 때 완벽 복원</span>
+        </button>
+        <button type="button" class="service-card" data-service="입주·상가·준공 청소">
+          <div class="service-top">
+            <span>입주 · 상가 · 준공 청소</span>
+            <span class="service-tag">대형 현장</span>
+          </div>
+          <span class="service-desc">입주청소·이사청소·상가청소·준공청소, 대형 매장·사무실·신축 준공 후 미세 분진 제거 및 마감 케어</span>
+        </button>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>실제 작업 사례</h2>
+        <p>황금 홈케어가 직접 시공하고 검수까지 마친 100% 실제 현장입니다.</p>
+      </div>
+
+      <div class="ba-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <strong style="font-size:16px;">거실 주거정리 Before &amp; After</strong>
+          <span class="case-tag">실제 시공 전후</span>
+        </div>
+        <div class="ba-grid">
+          <div class="ba-item">
+            <img src="real-before-living.jpg" alt="거실 정리 작업 전 모습" />
+            <span class="ba-label">작업 전</span>
+          </div>
+          <div class="ba-item">
+            <img src="real-after-living.jpg" alt="거실 정리 작업 후 모습" />
+            <span class="ba-label after">작업 후</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cases-grid">
+        <article class="case-card">
+          <div class="case-media">
+            <img src="real-truck.jpg" alt="1톤 트럭 대량 폐기물 반출 현장" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">폐기물 반출</span>
+            <h3>대량 폐기물 신속 수거</h3>
+            <p>자체 차량과 전문 인력으로 대량 마대 및 생활 폐기물을 안전하게 반출합니다.</p>
+          </div>
+        </article>
+        <article class="case-card">
+          <div class="case-media">
+            <img src="real-team-work.jpg" alt="대형 가구 및 집기 반출 작업" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">유품 · 가구 정리</span>
+            <h3>대형 가구 · 집기 책임 정리</h3>
+            <p>무거운 가구 반출부터 세심한 유품 분류까지 2인 1조 이상이 안전하게 진행합니다.</p>
+          </div>
+        </article>
+        <article class="case-card">
+          <div class="case-media">
+            <img src="real-closet-after.jpg" alt="의류 정리 완료 후 행거 모습" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">생활 정돈</span>
+            <h3>의류 · 수납공간 맞춤 정돈</h3>
+            <p>버릴 것과 남길 것을 구분한 뒤 바로 생활하실 수 있게 깔끔히 정리해 드립니다.</p>
+          </div>
+        </article>
+        <article class="case-card">
+          <div class="case-media">
+            <img src="real-kitchen-work.jpg" alt="업소용 화구 고압 세척 작업" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">업소 주방 청소</span>
+            <h3>업소용 화구 · 기름때 세척</h3>
+            <p>눌어붙은 기름때와 탄 자국을 전용 약품과 고압 세척으로 말끔히 제거합니다.</p>
+          </div>
+        </article>
+        <article class="case-card">
+          <div class="case-media">
+            <img src="real-commercial.jpg" alt="대형 상가 준공 청소 현장" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">상가 · 준공 청소</span>
+            <h3>대형 상가 · 매장 준공 케어</h3>
+            <p>넓은 영업장과 인테리어 현장의 미세 분진·자국까지 완벽하게 마감합니다.</p>
+          </div>
+        </article>
+        <article class="case-card">
+          <div class="case-media">
+            <img src="case-bath.png" alt="욕실 타일 및 유리 파티션 물때 제거 사례" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">욕실 · 입주 케어</span>
+            <h3>욕실 타일 · 물때 살균 복원</h3>
+            <p>석회·물때와 곰팡이를 안전 약품으로 닦아내 새 공간처럼 투명하게 마무리합니다.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="split-panel">
+      <div class="split-media">
+        <img src="team.png" alt="깔끔한 유니폼을 입은 전문 청소 매니저" />
+      </div>
+      <div class="split-body">
+        <div class="section-head" style="margin-bottom: 0;">
+          <h2>투명하고 체계적인 진행 과정</h2>
+          <p>추가 비용 걱정 없이 정직한 절차로 진행합니다.</p>
+        </div>
+        <ol class="steps">
+          <li><span class="step-num">1</span><div><strong>무료 상담 및 일정 확인</strong><br><span style="color:var(--ink-muted);font-size:14px;">공간 면적과 현장 상태를 확인하고 투명한 견적을 안내합니다.</span></div></li>
+          <li><span class="step-num">2</span><div><strong>전문 직영팀 현장 방문</strong><br><span style="color:var(--ink-muted);font-size:14px;">약속된 시간에 구역별 전문 장비와 친환경 약품을 지참해 방문합니다.</span></div></li>
+          <li><span class="step-num">3</span><div><strong>구역별 정밀 시공</strong><br><span style="color:var(--ink-muted);font-size:14px;">창틀·주방·욕실·바닥까지 체크리스트에 따라 빠짐없이 청소합니다.</span></div></li>
+          <li><span class="step-num">4</span><div><strong>고객 합동 검수 및 정산</strong><br><span style="color:var(--ink-muted);font-size:14px;">직접 확인하시고 만족하신 뒤에 정산하며, 5일 내 AS를 보장합니다.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="quote">
+      <div class="quote-box">
+        <div class="section-head" style="margin-bottom: 4px;">
+          <h2>간편 무료 견적 신청</h2>
+          <p>내용을 남겨주시면 확인 후 빠르게 안내해 드립니다.</p>
+        </div>
+        <form id="quoteForm" class="form-grid">
+          <div class="field">
+            <label for="serviceInput">청소 종류</label>
+            <select id="serviceInput">
+              <option value="주거·유품 정리">주거 · 유품 정리</option>
+              <option value="폐기물 수거·반출">폐기물 수거 · 반출</option>
+              <option value="업소 주방·특수 청소">업소 주방 · 특수 청소</option>
+              <option value="입주·상가·준공 청소">입주 · 상가 · 준공 청소</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sizeInput">공간 평수</label>
+            <select id="sizeInput">
+              <option value="10평대 이하">10평대 이하 (원룸·오피스텔)</option>
+              <option value="20평대" selected>20평대</option>
+              <option value="30평대">30평대</option>
+              <option value="40평 이상">40평 이상</option>
+              <option value="상가·사무실 별도">상가 · 사무실 (면적 별도)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="regionInput">지역 (시/구/동)</label>
+            <input id="regionInput" type="text" placeholder="예: 창원시 성산구 / 순천시" />
+          </div>
+          <div class="field">
+            <label for="phoneInput">연락처</label>
+            <input id="phoneInput" type="tel" placeholder="010-0000-0000" />
+          </div>
+          <div class="field full">
+            <label for="noteInput">요청 사항 (희망 날짜 등)</label>
+            <textarea id="noteInput" rows="2" placeholder="예: 1월 초 입주 예정입니다. 베란다 곰팡이 케어도 궁금해요."></textarea>
+          </div>
+          <div class="field full">
+            <button type="submit" class="btn-primary" style="width:100%;">견적 상담 신청하기</button>
+          </div>
+        </form>
+        <div id="quoteResult" class="quote-result" role="status">
+          <strong>견적 요청이 임시 저장되었습니다.</strong>
+          <span id="quoteSummary" style="font-size:14px;color:var(--ink-muted);"></span>
+          <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn-primary" href="tel:010-8120-1031" style="flex:1 1 160px;min-height:44px;">전화로 바로 연결하기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <strong>황금홈케어</strong> · 대표 박명수 · Tel. 010-8120-1031 · FAX. 050-8934-1031
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const serviceCards = document.querySelectorAll('.service-card');
+    const serviceSelect = document.getElementById('serviceInput');
+    const form = document.getElementById('quoteForm');
+    const resultBox = document.getElementById('quoteResult');
+    const summaryEl = document.getElementById('quoteSummary');
+
+    function syncService(name) {
+      serviceSelect.value = name;
+      serviceCards.forEach(c => {
+        c.classList.toggle('active', c.dataset.service === name);
+      });
+    }
+
+    serviceCards.forEach(card => {
+      card.addEventListener('click', () => {
+        syncService(card.dataset.service);
+        localStorage.setItem('selected_service', card.dataset.service);
+      });
+    });
+
+    document.querySelectorAll('.kw-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        syncService(chip.dataset.service);
+        localStorage.setItem('selected_service', chip.dataset.service);
+      });
+    });
+
+    serviceSelect.addEventListener('change', () => {
+      syncService(serviceSelect.value);
+      localStorage.setItem('selected_service', serviceSelect.value);
+    });
+
+    const savedService = localStorage.getItem('selected_service');
+    if (savedService) syncService(savedService);
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const service = serviceSelect.value;
+      const size = document.getElementById('sizeInput').value;
+      const region = document.getElementById('regionInput').value.trim() || '지역 미입력';
+      const phone = document.getElementById('phoneInput').value.trim() || '연락처 미입력';
+      const note = document.getElementById('noteInput').value.trim();
+
+      const payload = { service, size, region, phone, note, at: new Date().toISOString() };
+      localStorage.setItem('last_quote_draft', JSON.stringify(payload));
+
+      summaryEl.textContent = `${service} · ${size} · ${region} (${phone})`;
+      resultBox.classList.add('show');
+    });
+  </script>
+</body>
+</html>
