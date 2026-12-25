@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>황금홈케어 · 특수청소·유품정리·입주청소 전문</title>
   <link rel="canonical" href="https://goldenhomecare.co.kr/" />
-  <meta name="description" content="황금홈케어 - 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
-  <meta name="keywords" content="황금홈케어, 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소" />
+  <meta name="description" content="황금홈케어 - 전국 전지역 출장·무료 상담 가능. 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
+  <meta name="keywords" content="황금홈케어, 전국출장, 전국청소, 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소" />
   <meta name="robots" content="index, follow" />
   <meta name="naver-site-verification" content="80fbd28dffaee7686805bafe3814bcd5c355fa7a" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="황금홈케어" />
   <meta property="og:url" content="https://goldenhomecare.co.kr/" />
   <meta property="og:title" content="황금홈케어 · 특수청소·유품정리·입주청소 전문" />
-  <meta property="og:description" content="주거·유품 정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 특수청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
+  <meta property="og:description" content="전국 전지역 출장·무료 상담 가능. 주거·유품 정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 특수청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary" />
   <script type="application/ld+json">
@@ -22,7 +22,8 @@
     "@type": "LocalBusiness",
     "name": "황금홈케어",
     "url": "https://goldenhomecare.co.kr/",
-    "description": "특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문 청소 업체",
+    "description": "전국 전지역 출장·무료 상담 가능. 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문 청소 업체",
+    "areaServed": "대한민국 전국",
     "telephone": "010-8120-1031",
     "faxNumber": "050-8934-1031",
     "founder": { "@type": "Person", "name": "박명수" },
@@ -181,18 +182,28 @@
       }
     }
 
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
     .hero-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      align-self: flex-start;
       padding: 6px 12px;
       border-radius: 999px;
       background: var(--accent-soft);
       color: var(--accent);
       font-size: 13px;
       font-weight: 700;
-      margin-bottom: 14px;
+    }
+
+    .hero-badge.primary {
+      color: var(--accent-dark);
+      border: 1px solid var(--accent);
     }
 
     .hero h1 {
@@ -579,6 +590,26 @@
       box-shadow: var(--shadow);
     }
 
+    .nationwide-note {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 12px 0 0;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: var(--accent-dark);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .nationwide-note {
+        color: var(--accent);
+      }
+    }
+
     .form-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -723,9 +754,12 @@
 
     <section class="hero">
       <div class="hero-copy">
-        <span class="hero-badge">100% 직영팀 책임 시공 · 친환경 세제</span>
+        <div class="hero-badges">
+          <span class="hero-badge primary">전국 전지역 출장 · 무료 상담 가능</span>
+          <span class="hero-badge">100% 직영팀 책임 시공 · 친환경 세제</span>
+        </div>
         <h1>보이지 않는 곳까지,<br>내 집처럼 깨끗하게</h1>
-        <p>하청 없이 직접 교육받은 전문 팀이 방문합니다. 꼼꼼한 현장 검수와 사후 AS까지, 믿고 맡길 수 있는 청소의 기준을 약속드립니다.</p>
+        <p>전국 어디든 하청 없이 직접 교육받은 직영 전문 팀이 방문합니다. 꼼꼼한 현장 검수와 사후 AS까지, 믿고 맡길 수 있는 청소의 기준을 약속드립니다.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="#quote">무료 견적 문의하기</a>
           <a class="btn-secondary" href="tel:010-8120-1031">바로 전화 상담</a>
@@ -924,7 +958,7 @@
         </div>
         <ol class="steps">
           <li><span class="step-num">1</span><div><strong>무료 상담 및 일정 확인</strong><br><span style="color:var(--ink-muted);font-size:14px;">공간 면적과 현장 상태를 확인하고 투명한 견적을 안내합니다.</span></div></li>
-          <li><span class="step-num">2</span><div><strong>전문 직영팀 현장 방문</strong><br><span style="color:var(--ink-muted);font-size:14px;">약속된 시간에 구역별 전문 장비와 친환경 약품을 지참해 방문합니다.</span></div></li>
+          <li><span class="step-num">2</span><div><strong>전문 직영팀 현장 방문</strong><br><span style="color:var(--ink-muted);font-size:14px;">전국 어디든 약속된 시간에 구역별 전문 장비와 친환경 약품을 지참해 방문합니다.</span></div></li>
           <li><span class="step-num">3</span><div><strong>구역별 정밀 시공</strong><br><span style="color:var(--ink-muted);font-size:14px;">창틀·주방·욕실·바닥까지 체크리스트에 따라 빠짐없이 청소합니다.</span></div></li>
           <li><span class="step-num">4</span><div><strong>고객 합동 검수 및 정산</strong><br><span style="color:var(--ink-muted);font-size:14px;">직접 확인하시고 만족하신 뒤에 정산하며, 5일 내 AS를 보장합니다.</span></div></li>
         </ol>
@@ -935,8 +969,9 @@
       <div class="quote-box">
         <div class="section-head" style="margin-bottom: 4px;">
           <h2>간편 무료 견적 신청</h2>
-          <p>내용을 남겨주시면 확인 후 빠르게 안내해 드립니다.</p>
+          <p>전국 전지역 출장·무료 상담 가능합니다. 내용을 남겨주시면 확인 후 빠르게 안내해 드립니다.</p>
         </div>
+        <p class="nationwide-note">전국 어디든 직영팀 출장 가능 · 무료 상담 환영합니다</p>
         <form id="quoteForm" class="form-grid">
           <div class="field">
             <label for="serviceInput">청소 종류</label>
@@ -959,7 +994,7 @@
           </div>
           <div class="field">
             <label for="regionInput">지역 (시/구/동)</label>
-            <input id="regionInput" type="text" placeholder="예: 창원시 성산구 / 순천시" />
+            <input id="regionInput" type="text" placeholder="예: 창원시 성산구 / 순천시 (전국 어디든 출장 가능)" />
           </div>
           <div class="field">
             <label for="phoneInput">연락처</label>
@@ -985,7 +1020,8 @@
 
     <footer class="footer">
       <div>
-        <strong>황금홈케어</strong> · 대표 박명수 · Tel. 010-8120-1031 · FAX. 050-8934-1031
+        <strong>황금홈케어</strong> · 대표 박명수 · Tel. 010-8120-1031 · FAX. 050-8934-1031<br />
+        전국 전지역 출장 · 무료 상담 가능
       </div>
     </footer>
   </div>
