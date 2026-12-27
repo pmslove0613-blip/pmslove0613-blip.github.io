@@ -13,6 +13,7 @@
 - 홈페이지: https://goldenhomecare.co.kr/
 - 주소: 서울특별시 송파구 올림픽로35길 104, 13층 (우편번호 05504)
 - 네이버 블로그: https://blog.naver.com/thegreenlabel
+- 유튜브 공식 채널: https://www.youtube.com/@goldenhomecare_kr
 
 ## 주요 서비스 (10종)
 
@@ -89,4 +90,5 @@
 - [자주 묻는 질문 (FAQ)](https://goldenhomecare.co.kr/#faq)
 - [전문 장비 안내](https://goldenhomecare.co.kr/#equipment)
 - [간편 무료 견적 신청](https://goldenhomecare.co.kr/#quote)
+- [유튜브 공식 채널](https://www.youtube.com/@goldenhomecare_kr)
 - [사이트맵](https://goldenhomecare.co.kr/sitemap.xml)
