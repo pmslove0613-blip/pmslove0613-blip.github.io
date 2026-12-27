@@ -49,23 +49,24 @@
       1. Sunlit tiled bathroom / porcelain sink: crisp white ceramic, chrome gleam, clear water blue.
       2. Freshly laundered hotel linen: warm ivory cotton, crisp crease, soft slate typography.
       3. Precision inspection clipboard: deep navy uniform, clean checklist grid, sky-blue seal.
-      Chosen look: Sunlit porcelain & deep navy uniform — pure ceramic white (#FFFFFF / #F4F8FB) ground
-      with authoritative deep navy (#0F2942) typography and clear sky-aqua (#0284C7) accents,
-      conveying spotless cleanliness and rock-solid reliability.
+      Chosen look: Deep navy & champagne gold signature — warm ivory ground (#F7F5F0) with
+      authoritative deep navy (#0E1726) typography and champagne gold (#8F6C1F / #E2C06D) accents.
+      The hero sits in a deep navy gradient card (#0E1726 → #162238) framed with gold hairlines,
+      matching the brand logo and business card.
     */
     :root {
-      --bg: #F4F8FB;
+      --bg: #F7F5F0;
       --surface: #FFFFFF;
-      --surface-soft: #EBF3F9;
-      --ink: #0F2942;
-      --ink-muted: #475569;
-      --accent: #0284C7;
-      --accent-dark: #0369A1;
-      --accent-soft: #E0F2FE;
-      --border: #DCE6F0;
+      --surface-soft: #F3EFE6;
+      --ink: #0E1726;
+      --ink-muted: #525E70;
+      --accent: #8F6C1F;
+      --accent-dark: #6E5212;
+      --accent-soft: #F6EEDC;
+      --border: #E5DFD2;
       --success: #0D9488;
       --radius: 16px;
-      --shadow: 0 8px 24px rgba(15, 41, 66, 0.06);
+      --shadow: 0 8px 24px rgba(14, 23, 38, 0.07);
       --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
       --font-serif: 'Noto Serif KR', 'Nanum Myeongjo', 'Apple SD Gothic Neo', serif;
       /* Brand signature: deep navy + champagne gold */
@@ -82,15 +83,15 @@
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0B1622;
-        --surface: #122131;
-        --surface-soft: #182C40;
-        --ink: #F1F5F9;
-        --ink-muted: #94A3B8;
-        --accent: #38BDF8;
-        --accent-dark: #0EA5E9;
-        --accent-soft: rgba(56, 189, 248, 0.14);
-        --border: #23394F;
+        --bg: #0B1320;
+        --surface: #121D2E;
+        --surface-soft: #1A2940;
+        --ink: #F3F5F8;
+        --ink-muted: #9AA7B8;
+        --accent: #E2C06D;
+        --accent-dark: #D4AF37;
+        --accent-soft: rgba(226, 192, 109, 0.14);
+        --border: #263850;
         --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
       }
     }
@@ -244,6 +245,15 @@
       .brand-name { font-size: 15px; letter-spacing: 0.08em; }
       .brand-sub { letter-spacing: 0.12em; }
       .call-pill { font-size: 12px; padding: 8px 10px; }
+    }
+
+    @media (max-width: 340px) {
+      .brand-mark { width: 34px; height: 34px; padding: 3px; }
+      .brand-name { font-size: 14px; letter-spacing: 0.04em; }
+      .brand-sub { display: none; }
+      .call-pill { font-size: 11.5px; padding: 7px 9px; }
+      .hero-badge { letter-spacing: 0; gap: 6px; }
+      .hero-badge.primary { padding: 6px 10px; }
     }
 
     /* ===== Premium Hero Shell: Deep Navy + Champagne Gold ===== */
@@ -827,7 +837,8 @@
     }
 
     .ba-label.after {
-      background: var(--accent);
+      background: linear-gradient(135deg, #E2C06D, #B8902F);
+      color: #0E1726;
     }
 
     /* Team / Process */
@@ -882,8 +893,8 @@
       width: 28px;
       height: 28px;
       border-radius: 999px;
-      background: var(--accent);
-      color: #fff;
+      background: linear-gradient(135deg, #E2C06D, #B8902F);
+      color: #0E1726;
       font-weight: 800;
       font-size: 13px;
       display: grid;
