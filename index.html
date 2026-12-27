@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>황금홈케어 · 특수청소·유품정리·입주청소 전문</title>
   <link rel="canonical" href="https://goldenhomecare.co.kr/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <meta name="description" content="황금홈케어 - 전국 전지역 출장·무료 상담 가능. 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
   <meta name="keywords" content="황금홈케어, 전국출장, 전국청소, 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소" />
   <meta name="robots" content="index, follow" />
@@ -62,6 +66,18 @@
       --success: #0D9488;
       --radius: 16px;
       --shadow: 0 8px 24px rgba(15, 41, 66, 0.06);
+      --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      --font-serif: 'Noto Serif KR', 'Nanum Myeongjo', 'Apple SD Gothic Neo', serif;
+      /* Brand signature: deep navy + champagne gold */
+      --navy-900: #0B1320;
+      --navy-800: #0E1726;
+      --navy-700: #162238;
+      --ivory: #F8FAFC;
+      --ivory-muted: #CBD5E1;
+      --gold-100: #F6E7BC;
+      --gold-300: #E2C06D;
+      --gold-500: #D4AF37;
+      --gold-700: #C69C3A;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -89,8 +105,10 @@
       padding: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      font-family: var(--font-sans);
       line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
     }
 
@@ -100,35 +118,47 @@
       padding: 0 18px calc(36px + env(safe-area-inset-bottom));
     }
 
-    /* Top bar */
+    /* ===== Top bar (inside the premium hero shell) ===== */
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 16px 0 12px;
-      gap: 12px;
+      gap: 10px;
+      padding: 6px 4px 15px;
+      margin-bottom: 4px;
+      position: relative;
+    }
+
+    .topbar::after {
+      content: "";
+      position: absolute;
+      left: 4px;
+      right: 4px;
+      bottom: 0;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(226, 192, 109, 0.55), rgba(226, 192, 109, 0.14) 38%, rgba(226, 192, 109, 0.14) 62%, rgba(226, 192, 109, 0.55));
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 18px;
-      letter-spacing: -0.02em;
+      gap: 11px;
+      min-width: 0;
+      color: var(--ivory);
     }
 
     .brand-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
       background: #FFFFFF;
-      border: 1px solid var(--border);
       padding: 4px;
       display: grid;
       place-items: center;
       flex-shrink: 0;
       overflow: hidden;
+      border: 1px solid rgba(226, 192, 109, 0.6);
+      box-shadow: 0 0 0 3px rgba(226, 192, 109, 0.12), 0 8px 18px rgba(0, 0, 0, 0.35);
     }
 
     .brand-mark img {
@@ -138,47 +168,157 @@
       display: block;
     }
 
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 1.1;
+      letter-spacing: 0.14em;
+      color: var(--ivory);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 8.5px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: 0.28em;
+      color: var(--gold-300);
+      white-space: nowrap;
+    }
+
     .call-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       padding: 10px 14px;
       min-height: 44px;
       border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--ink);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(226, 192, 109, 0.45);
+      color: var(--ivory);
       text-decoration: none;
       font-weight: 700;
       font-size: 14px;
-      box-shadow: var(--shadow);
-      transition: transform 0.12s ease;
+      letter-spacing: 0.02em;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 6px 16px rgba(0, 0, 0, 0.28);
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+
+    .call-pill svg {
+      color: var(--gold-300);
+      flex-shrink: 0;
     }
 
     .call-pill:active {
       transform: scale(0.97);
     }
 
-    /* Hero */
-    .hero {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 22px;
+    @media (hover: hover) {
+      .call-pill:hover {
+        border-color: rgba(243, 224, 172, 0.8);
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand-mark { width: 40px; height: 40px; border-radius: 11px; }
+      .brand { gap: 9px; }
+      .brand-name { font-size: 16px; letter-spacing: 0.12em; }
+      .brand-sub { font-size: 7.5px; letter-spacing: 0.2em; }
+      .call-pill { padding: 9px 12px; font-size: 13px; gap: 6px; }
+      .call-pill svg { width: 14px; height: 14px; }
+      .hero-shell { padding: 12px 12px 14px; border-radius: 24px; }
+      .hero-inner-frame { inset: 6px; border-radius: 19px; }
+    }
+
+    @media (max-width: 370px) {
+      .brand-name { font-size: 15px; letter-spacing: 0.08em; }
+      .brand-sub { letter-spacing: 0.12em; }
+      .call-pill { font-size: 12px; padding: 8px 10px; }
+    }
+
+    /* ===== Premium Hero Shell: Deep Navy + Champagne Gold ===== */
+    .hero-shell {
+      position: relative;
+      margin-top: 16px;
+      padding: 14px 14px 16px;
+      border-radius: 28px;
+      background:
+        radial-gradient(110% 85% at 95% -15%, rgba(226, 192, 109, 0.24) 0%, rgba(226, 192, 109, 0.07) 30%, rgba(226, 192, 109, 0) 58%),
+        radial-gradient(80% 70% at -10% 115%, rgba(48, 82, 138, 0.55) 0%, rgba(48, 82, 138, 0) 62%),
+        linear-gradient(158deg, #0E1726 0%, #111C2F 48%, #162238 100%);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 26px 54px rgba(8, 15, 29, 0.40), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      color: var(--ivory);
       overflow: hidden;
-      box-shadow: var(--shadow);
+      isolation: isolate;
+    }
+
+    .hero-shell::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 12%;
+      right: 12%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(246, 231, 188, 0.95) 32%, rgba(212, 175, 55, 0.95) 68%, transparent);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .hero-shell::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(118deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 9px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-shell > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-shell > .hero-inner-frame {
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(226, 192, 109, 0.13);
+      border-radius: 21px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero {
+      margin-top: 0;
       display: grid;
       grid-template-columns: 1fr;
+      border: none;
+      border-radius: 0;
+      background: none;
+      box-shadow: none;
+      overflow: visible;
     }
 
     @media (min-width: 760px) {
       .hero {
-        grid-template-columns: 1.05fr 0.95fr;
+        grid-template-columns: 1.06fr 0.94fr;
         align-items: stretch;
+        gap: 24px;
       }
     }
 
     .hero-copy {
-      padding: 28px 24px;
+      padding: 20px 4px 22px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -187,46 +327,118 @@
 
     @media (min-width: 760px) {
       .hero-copy {
-        padding: 40px 36px;
+        padding: 30px 4px 32px 12px;
       }
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      color: var(--gold-300);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.34em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .hero-eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      flex-shrink: 0;
+      background: linear-gradient(90deg, rgba(226, 192, 109, 0), rgba(226, 192, 109, 0.95));
+    }
+
+    .hero-eyebrow::after {
+      content: "";
+      width: 46px;
+      height: 1px;
+      flex-shrink: 0;
+      background: linear-gradient(90deg, rgba(226, 192, 109, 0.7), rgba(226, 192, 109, 0));
     }
 
     .hero-badges {
       display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 14px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 9px;
+      margin-bottom: 16px;
     }
 
     .hero-badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 700;
+      gap: 8px;
+      padding: 1px 0;
+      white-space: nowrap;
+      font-size: clamp(11px, 3.05vw, 12.5px);
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+      color: #CBD5E1;
+    }
+
+    .hero-badge::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      flex-shrink: 0;
+      background: var(--gold-300);
+      transform: rotate(45deg);
+      box-shadow: 0 0 8px rgba(226, 192, 109, 0.7);
     }
 
     .hero-badge.primary {
-      color: var(--accent-dark);
-      border: 1px solid var(--accent);
+      padding: 7px 14px 7px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 192, 109, 0.42);
+      background: linear-gradient(135deg, rgba(226, 192, 109, 0.20) 0%, rgba(212, 175, 55, 0.05) 100%);
+      color: #F3E0AC;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-badge.primary::before {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      transform: none;
+      background: linear-gradient(135deg, #F6E7BC, #CFA53F);
+      box-shadow: 0 0 10px rgba(226, 192, 109, 0.8);
     }
 
     .hero h1 {
-      margin: 0 0 12px;
-      font-size: clamp(26px, 4.5vw, 36px);
-      line-height: 1.25;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      margin: 0 0 14px;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 4.4vw, 37px);
+      line-height: 1.38;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ivory);
+      word-break: keep-all;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero h1 .gold-text {
+      background: linear-gradient(112deg, #F6E7BC 0%, #E2C06D 36%, #CFA53F 66%, #F0D892 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #E2C06D;
     }
 
     .hero p {
-      margin: 0 0 22px;
-      color: var(--ink-muted);
-      font-size: 16px;
+      margin: 0 0 24px;
+      max-width: 34em;
+      color: #CBD5E1;
+      font-size: 15px;
+      line-height: 1.78;
+      letter-spacing: -0.004em;
+      word-break: keep-all;
     }
 
     .hero-actions {
@@ -240,44 +452,85 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      min-height: 48px;
-      padding: 12px 20px;
+      min-height: 50px;
+      padding: 13px 20px;
       border-radius: 12px;
       font-weight: 700;
       font-size: 15px;
+      letter-spacing: 0.01em;
       font-family: inherit;
       text-decoration: none;
       cursor: pointer;
-      border: none;
-      transition: transform 0.12s ease, background 0.15s ease;
+      transition: transform 0.12s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease, filter 0.2s ease;
     }
 
     .btn-primary {
-      background: var(--accent);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, #E9CD86 0%, #D9B658 42%, #C69C3A 100%);
+      color: #0E1726;
+      font-weight: 800;
+      border: 1px solid rgba(246, 231, 188, 0.55);
       flex: 1 1 170px;
+      box-shadow: 0 14px 28px rgba(198, 156, 58, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.45), inset 0 -1px 0 rgba(110, 78, 14, 0.30);
+    }
+
+    .btn-primary .btn-arrow {
+      font-size: 16px;
+      line-height: 1;
+      transition: transform 0.15s ease;
     }
 
     .btn-primary:active {
       transform: scale(0.98);
-      background: var(--accent-dark);
+      filter: brightness(0.96);
     }
 
     .btn-secondary {
-      background: var(--surface-soft);
-      color: var(--ink);
-      border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+      color: var(--ivory);
+      border: 1px solid rgba(226, 192, 109, 0.45);
       flex: 1 1 140px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 10px 22px rgba(0, 0, 0, 0.22);
+    }
+
+    .btn-secondary svg {
+      color: var(--gold-300);
+      flex-shrink: 0;
     }
 
     .btn-secondary:active {
       transform: scale(0.98);
+      border-color: rgba(243, 224, 172, 0.8);
+    }
+
+    @media (hover: hover) {
+      .btn-primary:hover {
+        filter: brightness(1.04);
+        box-shadow: 0 16px 32px rgba(198, 156, 58, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      }
+      .btn-primary:hover .btn-arrow {
+        transform: translateX(3px);
+      }
+      .btn-secondary:hover {
+        border-color: rgba(243, 224, 172, 0.8);
+        background: rgba(255, 255, 255, 0.10);
+      }
     }
 
     .hero-media {
       position: relative;
-      min-height: 230px;
-      background: var(--surface-soft);
+      min-height: 216px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #0B1320;
+      border: 1px solid rgba(226, 192, 109, 0.24);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.38);
+    }
+
+    @media (max-width: 759px) {
+      .hero-media {
+        aspect-ratio: 16 / 10;
+        min-height: 0;
+      }
     }
 
     .hero-media img {
@@ -285,6 +538,43 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(14, 23, 38, 0.42) 0%, rgba(14, 23, 38, 0) 30%, rgba(14, 23, 38, 0) 68%, rgba(14, 23, 38, 0.38) 100%);
+    }
+
+    .hero-media-tag {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(10, 17, 29, 0.62);
+      border: 1px solid rgba(226, 192, 109, 0.4);
+      color: #F1DFA6;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .hero-media-tag::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #E2C06D;
     }
 
     /* Section */
@@ -296,11 +586,22 @@
       margin-bottom: 14px;
     }
 
+    .section-head::before {
+      content: "";
+      display: block;
+      width: 26px;
+      height: 2px;
+      border-radius: 2px;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #C69C3A, #E9CD86);
+    }
+
     .section-head h2 {
-      margin: 0 0 4px;
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
+      margin: 0 0 5px;
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
     }
 
     .section-head p {
@@ -836,38 +1137,51 @@
 </head>
 <body>
   <div class="wrap">
-    <header class="topbar">
-      <div class="brand">
-        <div class="brand-mark">
-          <img src="logo.png" alt="황금홈케어 로고" />
+    <div class="hero-shell">
+      <span class="hero-inner-frame" aria-hidden="true"></span>
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">
+            <img src="logo.png" alt="황금홈케어 로고" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">황금홈케어</span>
+            <span class="brand-sub">GOLDEN HOME CARE</span>
+          </div>
         </div>
-        <span>황금홈케어</span>
-      </div>
-      <a class="call-pill" href="tel:010-8120-1031">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-        </svg>
-        010-8120-1031
-      </a>
-    </header>
+        <a class="call-pill" href="tel:010-8120-1031">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          010-8120-1031
+        </a>
+      </header>
 
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="hero-badges">
-          <span class="hero-badge primary">전국 전지역 출장 · 무료 상담 가능</span>
-          <span class="hero-badge">100% 직영팀 책임 시공 · 경력 8년 6개월 · 친환경 세제</span>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">PREMIUM HOME CLEANING</div>
+          <div class="hero-badges">
+            <span class="hero-badge primary">전국 전지역 출장 · 무료 상담</span>
+            <span class="hero-badge">경력 8년 6개월 · 100% 직영 책임 시공</span>
+          </div>
+          <h1>보이지 않는 곳까지,<br>내 집처럼 <span class="gold-text">깨끗하게</span></h1>
+          <p>전국 어디든 하청 없이, 경력 8년 6개월의 직영 전문 팀이 직접 방문합니다. 꼼꼼한 현장 검수와 사후 AS까지, 믿고 맡길 수 있는 청소의 기준을 약속드립니다.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#quote">무료 견적 문의하기<span class="btn-arrow" aria-hidden="true">→</span></a>
+            <a class="btn-secondary" href="tel:010-8120-1031">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              바로 전화 상담
+            </a>
+          </div>
         </div>
-        <h1>보이지 않는 곳까지,<br>내 집처럼 깨끗하게</h1>
-        <p>전국 어디든 하청 없이, 경력 8년 6개월의 직영 전문 팀이 직접 방문합니다. 꼼꼼한 현장 검수와 사후 AS까지, 믿고 맡길 수 있는 청소의 기준을 약속드립니다.</p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="#quote">무료 견적 문의하기</a>
-          <a class="btn-secondary" href="tel:010-8120-1031">바로 전화 상담</a>
+        <div class="hero-media">
+          <img src="hero.png" alt="햇살이 드는 깨끗하게 청소된 거실 공간" />
+          <span class="hero-media-tag">실제 시공 공간</span>
         </div>
-      </div>
-      <div class="hero-media">
-        <img src="hero.png" alt="햇살이 드는 깨끗하게 청소된 거실 공간" />
-      </div>
-    </section>
+      </section>
+    </div>
 
     <nav class="kw-strip" aria-label="주요 청소 서비스 키워드">
       <span class="kw-strip-label">주요 청소 서비스</span>
