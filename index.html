@@ -15,7 +15,16 @@
   <meta property="og:title" content="황금홈케어 · 특수청소·유품정리·입주청소 전문" />
   <meta property="og:description" content="전국 전지역 출장·무료 상담 가능. 주거·유품 정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 특수청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
   <meta property="og:locale" content="ko_KR" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://goldenhomecare.co.kr/og-image.jpg" />
+  <meta property="og:image:secure_url" content="https://goldenhomecare.co.kr/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="황금홈케어 · 햇살이 드는 깨끗하게 청소된 거실 공간" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="황금홈케어 · 특수청소·유품정리·입주청소 전문" />
+  <meta name="twitter:description" content="전국 전지역 출장·무료 상담 가능. 주거·유품 정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 특수청소, 업소용주방청소 전문. 100% 직영팀 책임 시공. 대표 박명수 010-8120-1031" />
+  <meta name="twitter:image" content="https://goldenhomecare.co.kr/og-image.jpg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -236,6 +245,7 @@
       border-radius: 12px;
       font-weight: 700;
       font-size: 15px;
+      font-family: inherit;
       text-decoration: none;
       cursor: pointer;
       border: none;
@@ -581,6 +591,39 @@
       margin-top: 1px;
     }
 
+    /* Professional Equipment */
+    .equip-list {
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .equip-list li {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .equip-list li::before {
+      content: "✓";
+      font-weight: 800;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .equip-list li {
+        color: var(--accent);
+      }
+    }
+
     /* Quote Form */
     .quote-box {
       background: var(--surface);
@@ -676,6 +719,56 @@
       margin-bottom: 4px;
     }
 
+    .quote-result-note {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .quote-summary {
+      margin: 0 0 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px dashed var(--accent);
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink);
+      white-space: pre-line;
+      word-break: break-word;
+    }
+
+    .quote-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .quote-actions .btn-primary,
+    .quote-actions .btn-secondary {
+      flex: 1 1 200px;
+      min-height: 46px;
+      padding: 10px 14px;
+      font-size: 14.5px;
+      width: auto;
+    }
+
+    .quote-help {
+      margin: 12px 0 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .quote-help strong {
+      color: var(--accent-dark);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .quote-help strong {
+        color: var(--accent);
+      }
+    }
+
     .footer {
       margin-top: 32px;
       padding-top: 20px;
@@ -756,10 +849,10 @@
       <div class="hero-copy">
         <div class="hero-badges">
           <span class="hero-badge primary">전국 전지역 출장 · 무료 상담 가능</span>
-          <span class="hero-badge">100% 직영팀 책임 시공 · 친환경 세제</span>
+          <span class="hero-badge">100% 직영팀 책임 시공 · 경력 8년 6개월 · 친환경 세제</span>
         </div>
         <h1>보이지 않는 곳까지,<br>내 집처럼 깨끗하게</h1>
-        <p>전국 어디든 하청 없이 직접 교육받은 직영 전문 팀이 방문합니다. 꼼꼼한 현장 검수와 사후 AS까지, 믿고 맡길 수 있는 청소의 기준을 약속드립니다.</p>
+        <p>전국 어디든 하청 없이, 경력 8년 6개월의 직영 전문 팀이 직접 방문합니다. 꼼꼼한 현장 검수와 사후 AS까지, 믿고 맡길 수 있는 청소의 기준을 약속드립니다.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="#quote">무료 견적 문의하기</a>
           <a class="btn-secondary" href="tel:010-8120-1031">바로 전화 상담</a>
@@ -798,7 +891,7 @@
             </svg>
           </div>
           <h3>100% 직영 전문팀 운영</h3>
-          <p>외주 하청 없이 본사 소속 전문 팀장이 직접 현장을 책임지고, 마감 검수까지 꼼꼼히 확인합니다.</p>
+          <p>청소 경력 8년 6개월의 본사 소속 직영 전문 팀장이 외주 하청 없이 직접 현장을 책임지고, 마감 검수까지 꼼꼼히 확인합니다.</p>
         </article>
         <article class="trust-card">
           <div class="trust-icon" aria-hidden="true">
@@ -857,6 +950,29 @@
           </div>
           <span class="service-desc">입주청소·이사청소·상가청소·준공청소, 대형 매장·사무실·신축 준공 후 미세 분진 제거 및 마감 케어</span>
         </button>
+      </div>
+    </section>
+
+    <section id="equipment">
+      <div class="section-head">
+        <h2>전문 장비 보유</h2>
+        <p>현장에 맞는 전문 장비를 직접 갖추고 출동해 묵은 찌든 때까지 확실하게 해결합니다.</p>
+      </div>
+      <div class="split-panel">
+        <div class="split-media">
+          <img src="real-equipment.jpg" alt="황금홈케어가 보유한 디월트 전동공구 풀세트, 대용량 청소기, 고압세척기 등 전문 장비" loading="lazy" />
+        </div>
+        <div class="split-body">
+          <span class="case-tag" style="align-self:flex-start;">전문 장비 자체 보유</span>
+          <h3 style="margin:10px 0 6px;font-size:18px;font-weight:800;">디월트 풀세트 · 고압세척기 등 전문 장비 보유</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">디월트 전동공구 풀세트와 대용량 청소기, 고압세척기까지 현장에 필요한 장비를 자체 보유하고 있습니다. 장비가 필요한 현장마다 빠짐없이 지참해 업소 주방 기름때, 곰팡이, 묵은 찌든 때를 확실하게 제거합니다.</p>
+          <ul class="equip-list">
+            <li>디월트 전동공구 풀세트</li>
+            <li>고압세척기</li>
+            <li>대용량 청소기</li>
+            <li>1톤 트럭 자체 보유</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -969,7 +1085,7 @@
       <div class="quote-box">
         <div class="section-head" style="margin-bottom: 4px;">
           <h2>간편 무료 견적 신청</h2>
-          <p>전국 전지역 출장·무료 상담 가능합니다. 내용을 남겨주시면 확인 후 빠르게 안내해 드립니다.</p>
+          <p>전국 전지역 출장·무료 상담 가능합니다. 아래 내용을 작성해 신청하시면 <strong>문자 또는 전화로 바로 접수</strong>됩니다.</p>
         </div>
         <p class="nationwide-note">전국 어디든 직영팀 출장 가능 · 무료 상담 환영합니다</p>
         <form id="quoteForm" class="form-grid">
@@ -1008,11 +1124,15 @@
             <button type="submit" class="btn-primary" style="width:100%;">견적 상담 신청하기</button>
           </div>
         </form>
-        <div id="quoteResult" class="quote-result" role="status">
-          <strong>견적 요청이 임시 저장되었습니다.</strong>
-          <span id="quoteSummary" style="font-size:14px;color:var(--ink-muted);"></span>
-          <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
-            <a class="btn-primary" href="tel:010-8120-1031" style="flex:1 1 160px;min-height:44px;">전화로 바로 연결하기</a>
+        <p class="quote-help">신청 버튼을 누르면 <strong>문자로 보내기</strong> · <strong>작성 내용 복사하기</strong> · <strong>전화로 바로 연결하기</strong> 버튼이 나타납니다.</p>
+        <div id="quoteResult" class="quote-result" role="status" aria-live="polite">
+          <strong>문자 또는 전화로 바로 접수됩니다.</strong>
+          <p class="quote-result-note">작성하신 내용을 확인하시고 <b>문자로 보내기</b>를 누르면 문자 앱에 내용이 자동으로 입력됩니다. 문자를 전송하시면 확인 후 바로 연락드립니다.</p>
+          <div id="quoteSummary" class="quote-summary"></div>
+          <div class="quote-actions">
+            <a id="smsLink" class="btn-primary" href="sms:010-8120-1031?&amp;body=">문자로 보내기 (010-8120-1031)</a>
+            <button type="button" id="copyBtn" class="btn-secondary">작성 내용 복사하기</button>
+            <a class="btn-secondary" href="tel:010-8120-1031">전화로 바로 연결하기 (010-8120-1031)</a>
           </div>
         </div>
       </div>
@@ -1068,6 +1188,34 @@
     const savedService = store.get('selected_service');
     if (savedService) syncService(savedService);
 
+    const OWNER_PHONE = '010-8120-1031';
+    const smsLink = document.getElementById('smsLink');
+    const copyBtn = document.getElementById('copyBtn');
+    let lastMessage = '';
+
+    function pad2(n) { return String(n).padStart(2, '0'); }
+
+    function formatNow(d) {
+      return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+    }
+
+    function buildMessage(p) {
+      const lines = [
+        '[황금홈케어 무료 견적 신청]',
+        `청소 종류: ${p.service}`,
+        `평수: ${p.size}`,
+        `지역: ${p.region}`,
+        `연락처: ${p.phone}`
+      ];
+      if (p.note) lines.push(`요청사항: ${p.note}`);
+      lines.push(`작성 시각: ${p.atText}`);
+      return lines.join('\n');
+    }
+
+    function isMobileDevice() {
+      return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+    }
+
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const service = serviceSelect.value;
@@ -1076,11 +1224,52 @@
       const phone = document.getElementById('phoneInput').value.trim() || '연락처 미입력';
       const note = document.getElementById('noteInput').value.trim();
 
-      const payload = { service, size, region, phone, note, at: new Date().toISOString() };
+      const now = new Date();
+      const payload = { service, size, region, phone, note, at: now.toISOString() };
       store.set('last_quote_draft', JSON.stringify(payload));
 
-      summaryEl.textContent = `${service} · ${size} · ${region} (${phone})`;
+      lastMessage = buildMessage({ service, size, region, phone, note, atText: formatNow(now) });
+      smsLink.href = `sms:${OWNER_PHONE}?&body=${encodeURIComponent(lastMessage)}`;
+      summaryEl.textContent = lastMessage;
+      copyBtn.textContent = '작성 내용 복사하기';
       resultBox.classList.add('show');
+
+      // 휴대폰에서는 신청과 동시에 문자 앱이 바로 열리도록 자동 연결합니다.
+      if (isMobileDevice()) {
+        window.setTimeout(() => { window.location.href = smsLink.href; }, 500);
+      }
+
+      if (resultBox.scrollIntoView) {
+        resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      if (!lastMessage) return;
+      let ok = false;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(lastMessage);
+          ok = true;
+        }
+      } catch (err) {
+        ok = false;
+      }
+      if (!ok) {
+        const ta = document.createElement('textarea');
+        ta.value = lastMessage;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.left = '-1000px';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+        document.body.removeChild(ta);
+      }
+      copyBtn.textContent = ok ? '✓ 복사되었습니다 — 문자에 붙여넣기' : '복사가 안 되면 내용을 길게 눌러 복사해 주세요';
+      window.setTimeout(() => { copyBtn.textContent = '작성 내용 복사하기'; }, 2500);
     });
   </script>
 </body>
