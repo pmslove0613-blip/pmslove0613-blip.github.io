@@ -84,7 +84,8 @@
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "준공청소" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "업소용주방청소" } }
       ]
-    }
+    },
+    "sameAs": ["https://blog.naver.com/thegreenlabel"]
   }
   </script>
   <script type="application/ld+json">
@@ -1421,6 +1422,34 @@
       font-size: 13px;
     }
 
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .footer-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 13px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .footer-links a:active {
+      transform: scale(0.97);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .footer-links a {
+        color: var(--accent);
+      }
+    }
+
     /* Keyword strip */
     .kw-strip {
       margin-top: 16px;
@@ -1881,6 +1910,9 @@
       <div>
         <strong>황금홈케어</strong> · 대표 박명수 · Tel. 010-8120-1031 · FAX. 050-8934-1031<br />
         전국 전지역 출장 · 무료 상담 가능
+      </div>
+      <div class="footer-links">
+        <a href="https://blog.naver.com/thegreenlabel" target="_blank" rel="noopener">네이버 공식 블로그</a>
       </div>
     </footer>
   </div>
