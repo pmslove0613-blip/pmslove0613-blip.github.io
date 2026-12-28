@@ -358,9 +358,9 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 5px;
+      gap: 4px;
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 800;
       letter-spacing: -0.01em;
       line-height: 1.1;
@@ -557,27 +557,30 @@
       aspect-ratio: 1087 / 614;
     }
 
-    .zoom-pill {
-      position: absolute;
-      right: 10px;
-      bottom: 10px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      color: var(--gold-50);
-      background: rgba(11, 19, 32, 0.8);
-      border: 1px solid rgba(226, 192, 109, 0.45);
-      -webkit-backdrop-filter: blur(4px);
-      backdrop-filter: blur(4px);
-    }
-
     .card-item figcaption {
       margin-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 4px 10px;
       text-align: center;
       font-size: 12.5px;
       color: var(--muted);
+    }
+
+    .zoom-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 192, 109, 0.4);
+      background: rgba(226, 192, 109, 0.08);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold-100);
+      white-space: nowrap;
     }
 
     .card-item figcaption strong {
@@ -876,17 +879,15 @@
         <figure class="card-item">
           <button type="button" class="card-thumb" data-full="card-front.png" data-label="명함 앞면 — H·G 골드 엠블럼" data-name="황금홈케어_명함_앞면.png" aria-label="명함 앞면 크게 보기">
             <img src="card-front.png" alt="황금홈케어 명함 앞면 — 딥 네이비 바탕에 H·G 골드 엠블럼과 GOLDEN HOME CARE" width="1087" height="614" loading="lazy" />
-            <span class="zoom-pill" aria-hidden="true">🔍 크게 보기</span>
           </button>
-          <figcaption><strong>앞면</strong> · H·G 골드 엠블럼</figcaption>
+          <figcaption><span><strong>앞면</strong> · H·G 골드 엠블럼</span><span class="zoom-hint" aria-hidden="true">🔍 눌러서 크게 보기</span></figcaption>
         </figure>
 
         <figure class="card-item">
           <button type="button" class="card-thumb" data-full="card-back.png" data-label="명함 뒷면 — 당근 프로필 QR 코드" data-name="황금홈케어_명함_뒷면_당근QR.png" aria-label="명함 뒷면(당근 QR) 크게 보기">
             <img src="card-back.png" alt="황금홈케어 명함 뒷면 — 대표 박명수, Tel. 010-8120-1031, FAX. 050-8934-1031, 주소, 당근 프로필 QR 코드" width="1087" height="614" loading="lazy" />
-            <span class="zoom-pill" aria-hidden="true">🔍 크게 보기</span>
           </button>
-          <figcaption><strong>뒷면</strong> · 당근 프로필 QR 코드</figcaption>
+          <figcaption><span><strong>뒷면</strong> · 당근 프로필 QR 코드</span><span class="zoom-hint" aria-hidden="true">🔍 눌러서 크게 보기</span></figcaption>
         </figure>
       </div>
     </section>
