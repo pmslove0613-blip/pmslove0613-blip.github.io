@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://goldenhomecare.co.kr/sitemap.xml
+Sitemap: https://hgindustry.co.kr/sitemap.xml
