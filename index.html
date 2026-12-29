@@ -386,36 +386,33 @@
     }
 
     @media (max-width: 480px) {
-      .brand-mark { width: 40px; height: 40px; border-radius: 11px; }
-      .brand { gap: 9px; }
-      .brand-name { font-size: 15px; letter-spacing: 0.06em; }
-      .brand-sub { font-size: 7.5px; letter-spacing: 0.14em; }
-      .call-pill { padding: 8px 11px; font-size: 12.5px; gap: 5px; }
-      .call-pill svg { width: 14px; height: 14px; }
+      .brand-mark { width: 38px; height: 38px; border-radius: 11px; }
+      .brand { gap: 8px; }
+      .brand-name { font-size: 14px; letter-spacing: 0.02em; }
+      .brand-sub { font-size: 7px; letter-spacing: 0.1em; }
+      .call-pill { padding: 8px 10px; font-size: 11.5px; gap: 5px; }
+      .call-pill svg { width: 13px; height: 13px; }
       .hero-shell { padding: 12px 12px 14px; border-radius: 24px; }
       .hero-inner-frame { inset: 6px; border-radius: 19px; }
-      .hero-eyebrow { font-size: 9px; letter-spacing: 0.1em; gap: 7px; white-space: normal; flex-wrap: wrap; row-gap: 4px; }
-      .hero-eyebrow::before { width: 12px; }
-      .hero-eyebrow::after { width: 14px; }
     }
 
     @media (max-width: 370px) {
-      .brand-name { font-size: 14px; letter-spacing: 0.02em; }
-      .brand-sub { font-size: 7px; letter-spacing: 0.1em; }
-      .call-pill { font-size: 11.5px; padding: 8px 9px; gap: 5px; }
-      .call-pill svg { width: 13px; height: 13px; }
+      .topbar { gap: 8px 8px; }
+      .brand-mark { width: 36px; height: 36px; }
+      .brand-name { font-size: 13px; letter-spacing: 0; }
+      .brand-sub { font-size: 6.5px; letter-spacing: 0.08em; }
+      .call-pill { font-size: 11px; padding: 7px 8px; gap: 4px; }
+      .call-pill svg { width: 12px; height: 12px; }
     }
 
     @media (max-width: 340px) {
-      .brand-mark { width: 34px; height: 34px; padding: 3px; }
-      .brand-name { font-size: 13px; letter-spacing: 0; }
+      .brand-mark { width: 32px; height: 32px; padding: 3px; }
+      .brand-name { font-size: 12px; letter-spacing: 0; }
       .brand-sub { display: none; }
-      .call-pill { font-size: 11px; padding: 7px 8px; }
+      .call-pill { font-size: 10.5px; padding: 6px 7px; gap: 4px; }
+      .call-pill svg { width: 11px; height: 11px; }
       .hero-badge { letter-spacing: 0; gap: 6px; }
       .hero-badge.primary { padding: 6px 10px; }
-      .hero-eyebrow { font-size: 8px; letter-spacing: 0.06em; gap: 6px; }
-      .hero-eyebrow::before { width: 10px; }
-      .hero-eyebrow::after { width: 10px; }
     }
 
     /* ===== Premium Hero Shell: Deep Navy + Champagne Gold ===== */
@@ -530,6 +527,19 @@
       height: 1px;
       flex-shrink: 0;
       background: linear-gradient(90deg, rgba(226, 192, 109, 0.7), rgba(226, 192, 109, 0));
+    }
+
+    /* 모바일: 아이브로우가 카드 밖으로 잘리지 않도록 자간·룰 폭을 줄이고 줄바꿈 허용 */
+    @media (max-width: 480px) {
+      .hero-eyebrow { font-size: 9px; letter-spacing: 0.1em; gap: 7px; white-space: normal; flex-wrap: wrap; row-gap: 4px; }
+      .hero-eyebrow::before { width: 12px; }
+      .hero-eyebrow::after { width: 14px; }
+    }
+
+    @media (max-width: 340px) {
+      .hero-eyebrow { font-size: 8px; letter-spacing: 0.06em; gap: 6px; }
+      .hero-eyebrow::before { width: 10px; }
+      .hero-eyebrow::after { width: 10px; }
     }
 
     .hero-badges {
