@@ -1833,6 +1833,263 @@
 
     .industry .div-keywords { color: rgba(203, 213, 225, 0.80); }
     .residential .div-keywords { color: #475569; }
+
+    /* ===== 시공 사례 — DIVISION 01 산업부 포트폴리오 ===== */
+    .pf-eyebrow {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      line-height: 1.2;
+      color: var(--accent-dark);
+    }
+
+    .pf-highlight {
+      position: relative;
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+      overflow: hidden;
+      color: var(--ivory);
+      background:
+        radial-gradient(120% 90% at 100% 0%, rgba(226, 192, 109, 0.20) 0%, rgba(226, 192, 109, 0) 55%),
+        radial-gradient(80% 70% at -10% 110%, rgba(48, 82, 138, 0.50) 0%, rgba(48, 82, 138, 0) 62%),
+        linear-gradient(155deg, #0E1726 0%, #131F34 55%, #1B2B46 100%);
+      border: 1px solid rgba(212, 175, 55, 0.34);
+      box-shadow: 0 20px 42px rgba(8, 15, 29, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .pf-highlight::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 10%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(246, 231, 188, 0.95) 35%, rgba(212, 175, 55, 0.95) 65%, transparent);
+      pointer-events: none;
+    }
+
+    .pf-highlight > * { position: relative; z-index: 1; }
+
+    .pf-hl-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pf-hl-kicker {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      color: var(--gold-300);
+    }
+
+    .pf-hl-title {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 700;
+      color: #F3F6FA;
+      letter-spacing: -0.01em;
+    }
+
+    .pf-highlight .case-tag {
+      background: rgba(226, 192, 109, 0.14);
+      border: 1px solid rgba(226, 192, 109, 0.45);
+      color: #F3E0AC;
+    }
+
+    .pf-highlight .ba-grid { margin-top: 14px; }
+
+    .pf-highlight .ba-item {
+      border: 1px solid rgba(226, 192, 109, 0.25);
+      border-radius: 12px;
+    }
+
+    .pf-highlight .ba-label {
+      background: rgba(11, 19, 32, 0.80);
+      color: #F8FAFC;
+    }
+
+    .pf-highlight .ba-label.after {
+      background: linear-gradient(135deg, #E2C06D, #B8902F);
+      color: #0E1726;
+    }
+
+    .pf-hl-desc {
+      margin: 12px 0 0;
+      font-size: 13.5px;
+      line-height: 1.68;
+      color: #CBD5E1;
+      word-break: keep-all;
+    }
+
+    .pf-steps {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .pf-steps span {
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #F3E0AC;
+      background: rgba(226, 192, 109, 0.10);
+      border: 1px solid rgba(226, 192, 109, 0.28);
+    }
+
+    .pf-steps .pf-arrow {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--gold-300);
+      font-size: 12px;
+    }
+
+    .pf-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 4px 0 12px;
+    }
+
+    .pf-filter button {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 40px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+    }
+
+    .pf-filter button .pf-n {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.62;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pf-filter button.active {
+      background: linear-gradient(155deg, #0E1726 0%, #1B2B46 100%);
+      border-color: rgba(212, 175, 55, 0.58);
+      color: #F3E0AC;
+      box-shadow: 0 8px 16px rgba(8, 15, 29, 0.22);
+    }
+
+    .pf-filter button.active .pf-n { opacity: 0.85; color: #E2C06D; }
+    .pf-filter button:active { transform: scale(0.97); }
+
+    @media (hover: hover) {
+      .pf-filter button:not(.active):hover { border-color: rgba(198, 156, 58, 0.6); background: var(--accent-soft); }
+    }
+
+    .pf-count {
+      margin: 0 0 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .pf-grid { margin-top: 0; }
+    .pf-grid .case-card[hidden] { display: none; }
+    .pf-grid .case-body p { line-height: 1.6; word-break: keep-all; }
+
+    .pf-more {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      color: var(--ivory);
+      background: linear-gradient(155deg, #0E1726 0%, #131F34 55%, #1B2B46 100%);
+      border: 1px solid rgba(212, 175, 55, 0.34);
+      box-shadow: 0 14px 30px rgba(8, 15, 29, 0.22);
+    }
+
+    .pf-more strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 15.5px;
+      color: #F3F6FA;
+    }
+
+    .pf-more > div > span {
+      display: block;
+      margin-top: 3px;
+      font-size: 12.5px;
+      color: #CBD5E1;
+    }
+
+    .pf-more a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #E9CD86 0%, #D9B658 42%, #C69C3A 100%);
+      color: #0E1726;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 10px 22px rgba(198, 156, 58, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    .pf-more a:active { transform: scale(0.98); }
+
+    .pf-subhead {
+      margin: 34px 0 14px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(198, 156, 58, 0.38);
+    }
+
+    .pf-subhead .pf-eyebrow { color: var(--accent); }
+
+    .pf-subhead h3 {
+      margin: 0 0 5px;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .pf-subhead p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    @media (max-width: 480px) {
+      .pf-highlight { padding: 15px; border-radius: 18px; }
+      .pf-hl-title { font-size: 15.5px; }
+      .pf-filter { gap: 6px; }
+      .pf-filter button { padding: 8px 11px; font-size: 12px; }
+      .pf-more { padding: 15px 16px; }
+      .pf-more a { width: 100%; justify-content: center; }
+    }
   </style>
 </head>
 <body>
@@ -2074,10 +2331,273 @@
       </div>
     </section>
 
-    <section>
+    <section id="cases" aria-labelledby="casesTitle">
       <div class="section-head">
-        <h2>실제 작업 사례</h2>
-        <p>HG 인더스트리가 직접 시공하고 검수까지 마친 100% 실제 현장입니다.</p>
+        <span class="pf-eyebrow">DIVISION 01 · HG INDUSTRY</span>
+        <h2 id="casesTitle">실제 작업 사례</h2>
+        <p>HG 인더스트리 산업·공장 사업부가 직접 시공한 대기업·공공기관·첨단 공장·대형 상가 현장입니다.</p>
+      </div>
+
+      <div class="pf-highlight">
+        <div class="pf-hl-top">
+          <div>
+            <span class="pf-hl-kicker">HIGHLIGHT · STONE RESTORATION</span>
+            <strong class="pf-hl-title">씰리침대 본사 · 화강석 엔진오일 오염 복원</strong>
+          </div>
+          <span class="case-tag">고난이도 석재 복원</span>
+        </div>
+        <div class="ba-grid">
+          <div class="ba-item">
+            <img src="assets/img/cases/ind-seal-before.jpg" alt="씰리침대 본사 화강석 바닥에 스며든 엔진오일 오염 — 작업 전" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="ba-label">작업 전</span>
+          </div>
+          <div class="ba-item">
+            <img src="assets/img/cases/ind-seal-after.jpg" alt="엔진오일 오염을 제거해 화강석 본래 결을 되살린 복원 완료 후" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="ba-label after">복원 후</span>
+          </div>
+        </div>
+        <p class="pf-hl-desc">깊숙이 스며든 엔진오일 오염에 특수 습포 약제를 도포하고 비닐로 밀봉해 심층 흡착·추출한 뒤, 화강석 본래의 결을 되살렸습니다.</p>
+        <div class="pf-steps" aria-label="석재 복원 단계">
+          <span>STEP 1 · 특수 습포 약제 도포</span><span class="pf-arrow" aria-hidden="true">→</span>
+          <span>STEP 2 · 밀봉 습포 · 심층 흡착</span><span class="pf-arrow" aria-hidden="true">→</span>
+          <span>결과 · 화강석 복원 완료</span>
+        </div>
+      </div>
+
+      <div class="pf-filter" role="group" aria-label="산업부 시공 사례 분류">
+        <button type="button" class="active" data-filter="all" aria-pressed="true">전체<span class="pf-n">21</span></button>
+        <button type="button" data-filter="corp" aria-pressed="false">대기업·공공기관<span class="pf-n">5</span></button>
+        <button type="button" data-filter="plant" aria-pressed="false">첨단 공장·중장비<span class="pf-n">4</span></button>
+        <button type="button" data-filter="special" aria-pressed="false">석재 복원·특수 공간<span class="pf-n">5</span></button>
+        <button type="button" data-filter="retail" aria-pressed="false">대형 상업·프랜차이즈<span class="pf-n">7</span></button>
+      </div>
+      <p class="pf-count" id="pfCount" aria-live="polite">전체 21개 현장</p>
+
+      <div class="cases-grid pf-grid" id="industryCases">
+        <article class="case-card" data-cat="corp">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-01-nh-andong.jpg" alt="NH농협 안동농산물유통센터 외관 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">대형 유통 · 외관</span>
+            <h3>NH농협 안동농산물유통센터</h3>
+            <p>지역 유통 거점 · 대형 판매 시설의 외관과 시설을 직접 케어했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="corp">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-02-kimpo-expressway.jpg" alt="한국도로공사 김포영업소 유리 구조물 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">공공기관 · 유리 구조물</span>
+            <h3>한국도로공사 김포영업소</h3>
+            <p>공공기관 시설과 유리 구조물을 꼼꼼하게 케어했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="corp">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-03-posco-pier.jpg" alt="포스코 배관 부두 산업 설비 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">산업 설비 · 배관 부두</span>
+            <h3>포스코 배관 부두</h3>
+            <p>대형 산업 설비가 밀집한 배관 부두 현장입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="corp">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-04-gyeyang-hq.jpg" alt="계양전동공구 사옥 외관 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">기업 사옥</span>
+            <h3>계양전동공구 사옥</h3>
+            <p>사옥과 부대 시설을 케어한 기업 시설 현장입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="corp">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-05-samkwang-hq.jpg" alt="삼광식품 본사 공장 외관 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">본사 · 공장</span>
+            <h3>삼광식품 본사 공장</h3>
+            <p>본사 사옥과 공장 시설을 케어한 식품 제조 현장입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="plant">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-06-cleanroom.jpg" alt="첨단 공장 클린룸 복도와 HMI 정밀 설비 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">첨단 공장 · 클린룸</span>
+            <h3>첨단 공장 · 클린룸</h3>
+            <p>정밀 설비와 청정 구역으로 이어지는 클린룸 복도를 케어했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="plant">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-07-precision-fab.jpg" alt="첨단 공정 정밀 설비 구역 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">첨단 공정 · 정밀 설비</span>
+            <h3>첨단 공정 · 정밀 설비</h3>
+            <p>첨단 공정 라인의 정밀 설비 구역을 케어했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="plant">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-08-hiab-crane.jpg" alt="HIAB 대형 크레인 중장비 현장" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">대형 크레인 · 중장비</span>
+            <h3>HIAB 대형 크레인 · 중장비</h3>
+            <p>고소 · 대형 현장을 위한 특수 장비가 투입된 현장입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="plant">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-09-wax-coating.jpg" alt="대형 상가 데코타일 바닥 박리 세척 후 고광택 왁스 코팅 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">에폭시 · 바닥 왁스 코팅</span>
+            <h3>대형 상가 데코타일 왁스 코팅</h3>
+            <p>박리 세척 후 고광택 수지 왁스 코팅으로 창밖 풍경과 조명이 거울처럼 비치는 바닥을 복원했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="special">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-10-yaun-byeoldang.jpg" alt="광주시 운영 한옥 펜션 야은별당 입구 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">한옥 펜션 · 입구</span>
+            <h3>야은별당 · 한옥 펜션</h3>
+            <p>광주시 운영 한옥 펜션 · 전통 한옥의 고즈넉한 품격을 지킨 공간입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="special">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-11-seochangnu.jpg" alt="광주시 운영 한옥 펜션 서창루 누각 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">한옥 펜션 · 누각</span>
+            <h3>서창루 · 한옥 펜션</h3>
+            <p>광주시 운영 한옥 펜션 · 누각과 마당이 어우러진 프리미엄 한옥입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="special">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-12-hanok-courtyard.jpg" alt="한옥 펜션 마당과 유리 회랑 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">한옥 펜션 · 마당</span>
+            <h3>한옥 펜션 마당 · 회랑</h3>
+            <p>전통 한옥과 유리 회랑이 어우러진 마당입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="special">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-13-hanok-hall.jpg" alt="한옥 펜션 연회 홀 내부 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">한옥 펜션 · 연회 홀</span>
+            <h3>한옥 펜션 연회 홀</h3>
+            <p>통유리 창으로 마당이 펼쳐진 한옥 연회 홀입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="special">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-14-greenhouse-cafe.jpg" alt="온실형 대형 카페 내부 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">온실형 대형 카페</span>
+            <h3>온실형 대형 카페</h3>
+            <p>유리 온실 가득 자연광이 들어오는 넓은 카페 공간입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="retail">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-15-nc-dept.jpg" alt="NC백화점 야간 외관 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">백화점 · 외관</span>
+            <h3>NC백화점</h3>
+            <p>대형 백화점 외관과 시설을 케어한 현장입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="retail">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-16-gc-ochang.jpg" alt="GC녹십자 오창 행사장 클리닝 및 폐기물 관리 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">대형 기업 행사장</span>
+            <h3>GC녹십자 오창 행사장</h3>
+            <p>대형 기업 행사장의 클리닝과 폐기물 관리를 진행했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="retail">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-17-oliveyoung.jpg" alt="올리브영 매장 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">프랜차이즈 매장</span>
+            <h3>올리브영 매장</h3>
+            <p>대형 프랜차이즈 매장을 케어했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="retail">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-18-seven.jpg" alt="세븐일레븐 매장 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">프랜차이즈 매장</span>
+            <h3>세븐일레븐 매장</h3>
+            <p>대형 프랜차이즈 매장을 케어했습니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="retail">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-19-seven-exterior.jpg" alt="세븐일레븐 매장 외관 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">프랜차이즈 매장 외관</span>
+            <h3>세븐일레븐 매장 외관</h3>
+            <p>매장 외관과 간판 시설을 케어한 현장입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="retail">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-20-soil-station.jpg" alt="S-OIL 주유소 캐노피 외관 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">주유소 · 캐노피</span>
+            <h3>S-OIL 주유소</h3>
+            <p>주유소 캐노피와 외관을 케어한 현장입니다.</p>
+          </div>
+        </article>
+        <article class="case-card" data-cat="retail">
+          <div class="case-media">
+            <img src="assets/img/cases/ind-21-compose-foam.jpg" alt="컴포즈커피 매장 고압 폼 세척 시공 사례" width="800" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="case-body">
+            <span class="case-tag">고압 폼 세척</span>
+            <h3>컴포즈커피 폼세척</h3>
+            <p>고압 폼 세척으로 매장 외관까지 깔끔하게 케어했습니다.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="pf-more">
+        <div>
+          <strong>공장 · 대형 상가 · 물류창고 시공 상담</strong>
+          <span>현장 사진과 면적을 보내주시면 투명하게 견적을 안내해 드립니다.</span>
+        </div>
+        <a class="div-cta pf-more-cta" href="#quote" data-service="대규모 공장 청소">산업 현장 견적 문의 <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="pf-subhead">
+        <span class="pf-eyebrow">DIVISION 02 · GOLDEN HOME CARE</span>
+        <h3>황금홈케어 · 주거·특수 시공 사례</h3>
+        <p>입주·이사·유품정리·폐기물 반출까지, HG 인더스트리 산하 주거·특수청소 사업부 황금홈케어의 실제 시공 현장입니다.</p>
       </div>
 
       <div class="ba-card">
@@ -2479,6 +2999,35 @@
       copyBtn.textContent = ok ? '✓ 복사되었습니다 — 문자에 붙여넣기' : '복사가 안 되면 내용을 길게 눌러 복사해 주세요';
       window.setTimeout(() => { copyBtn.textContent = '작성 내용 복사하기'; }, 2500);
     });
+  </script>
+
+  <script>
+    // 시공 사례 분류 필터 (DIVISION 01 산업부 포트폴리오)
+    (function () {
+      var btns = document.querySelectorAll('.pf-filter button');
+      var cards = document.querySelectorAll('#industryCases .case-card');
+      var countEl = document.getElementById('pfCount');
+      if (!btns.length || !cards.length) return;
+      var labels = { all: '전체' };
+      btns.forEach(function (b) { if (b.dataset.filter !== 'all') labels[b.dataset.filter] = b.textContent.replace(/\d+$/, '').trim(); });
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.dataset.filter;
+          btns.forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          var shown = 0;
+          cards.forEach(function (c) {
+            var ok = (f === 'all') || (c.dataset.cat === f);
+            c.hidden = !ok;
+            if (ok) shown++;
+          });
+          if (countEl) countEl.textContent = labels[f] + ' ' + shown + '개 현장';
+        });
+      });
+    })();
   </script>
 </body>
 </html>
