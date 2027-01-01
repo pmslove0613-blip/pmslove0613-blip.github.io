@@ -1736,6 +1736,93 @@
     .industry .div-headline { color: #F3F6FA; }
     .residential .div-headline { color: #0F172A; }
 
+    /* ===== 사업부 공식 마스코트 — HG 인더스트리 '에이치' · 황금홈케어 '황금이' ===== */
+    .div-intro {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .div-intro .div-headline {
+      flex: 1 1 auto;
+      min-width: 0;
+      margin: 0;
+    }
+
+    .div-mascot {
+      flex: 0 0 auto;
+      width: 100px;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .div-mascot-frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #E4E7EC;
+    }
+
+    .div-mascot-frame picture,
+    .div-mascot-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .div-mascot-frame img { object-fit: cover; }
+
+    .industry .div-mascot-frame {
+      border: 1px solid rgba(226, 192, 109, 0.62);
+      box-shadow: 0 0 0 3px rgba(226, 192, 109, 0.12), 0 14px 28px rgba(4, 9, 20, 0.45);
+    }
+
+    .residential .div-mascot-frame {
+      border: 1px solid rgba(198, 156, 58, 0.55);
+      box-shadow: 0 0 0 3px rgba(198, 156, 58, 0.12), 0 14px 26px rgba(15, 23, 42, 0.14);
+    }
+
+    .div-mascot figcaption {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      text-align: center;
+      line-height: 1.15;
+    }
+
+    .div-mascot-role {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .div-mascot-name {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .industry .div-mascot-role { color: rgba(226, 192, 109, 0.86); }
+    .industry .div-mascot-name { color: #F6E7BC; }
+    .residential .div-mascot-role { color: #8F6C1F; }
+    .residential .div-mascot-name { color: #0F172A; }
+
+    @media (min-width: 760px) {
+      .div-intro { gap: 18px; }
+      .div-mascot { width: 132px; }
+      .div-mascot-role { font-size: 10.5px; }
+      .div-mascot-name { font-size: 15px; }
+    }
+
     .div-list {
       list-style: none;
       margin: 0 0 18px;
@@ -2163,7 +2250,21 @@
               <span class="div-brand-kr">HG 인더스트리 · 산업·공장 사업부</span>
             </div>
           </div>
-          <p class="div-headline">산업·공장·대형 상가 클리닝 전문 기업</p>
+          <div class="div-intro">
+            <p class="div-headline">산업·공장·대형 상가 클리닝 전문 기업</p>
+            <figure class="div-mascot">
+              <span class="div-mascot-frame">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/mascots/mascot-h.webp" />
+                  <img src="assets/img/mascots/mascot-h.jpg" alt="HG 인더스트리 산업·공장 사업부 공식 마스코트 에이치 — HG 안전모를 쓰고 고압세척기로 세척하는 모습" width="600" height="750" loading="lazy" decoding="async" />
+                </picture>
+              </span>
+              <figcaption>
+                <span class="div-mascot-role">HG 인더스트리 마스코트</span>
+                <strong class="div-mascot-name">에이치</strong>
+              </figcaption>
+            </figure>
+          </div>
           <ul class="div-list">
             <li>대규모 공장 청소</li>
             <li>고압 청소</li>
@@ -2190,7 +2291,21 @@
               <span class="div-brand-kr">HG 인더스트리 산하 주거·특수청소 사업부</span>
             </div>
           </div>
-          <p class="div-headline">황금홈케어 · 경력 8년 주거·특수청소 전문 사업부</p>
+          <div class="div-intro">
+            <p class="div-headline">황금홈케어 · 경력 8년 주거·특수청소 전문 사업부</p>
+            <figure class="div-mascot">
+              <span class="div-mascot-frame">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/mascots/mascot-goldi.webp" />
+                  <img src="assets/img/mascots/mascot-goldi.jpg" alt="황금홈케어 주거·특수 사업부 공식 마스코트 황금이 — 윙크하며 황금 스퀴지를 들고 손 흔드는 모습" width="600" height="750" loading="lazy" decoding="async" />
+                </picture>
+              </span>
+              <figcaption>
+                <span class="div-mascot-role">황금홈케어 마스코트</span>
+                <strong class="div-mascot-name">황금이</strong>
+              </figcaption>
+            </figure>
+          </div>
           <ul class="div-list">
             <li>입주·이사·준공청소</li>
             <li>특수청소</li>
