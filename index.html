@@ -1038,6 +1038,76 @@
       display: block;
     }
 
+    /* 진행 과정 섹션 — 마스코트 에이치 안내판 프레임 */
+    .split-panel.process-panel .process-media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px 18px;
+      background:
+        radial-gradient(120% 90% at 100% 0%, rgba(226, 192, 109, 0.20) 0%, rgba(226, 192, 109, 0) 55%),
+        radial-gradient(80% 70% at -10% 110%, rgba(48, 82, 138, 0.50) 0%, rgba(48, 82, 138, 0) 62%),
+        linear-gradient(155deg, #0E1726 0%, #131F34 55%, #1B2B46 100%);
+    }
+
+    .process-mascot {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .process-mascot-frame {
+      display: block;
+      width: 214px;
+      max-width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #CED2D6;
+      border: 1px solid rgba(226, 192, 109, 0.62);
+      box-shadow: 0 0 0 3px rgba(226, 192, 109, 0.12), 0 16px 32px rgba(4, 9, 20, 0.5);
+    }
+
+    .process-panel .process-mascot-frame picture,
+    .process-panel .process-mascot-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      max-height: none;
+      object-fit: cover;
+    }
+
+    .process-mascot figcaption {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      text-align: center;
+      line-height: 1.15;
+    }
+
+    .process-mascot-role {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: rgba(226, 192, 109, 0.86);
+      white-space: nowrap;
+    }
+
+    .process-mascot-name {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #F6E7BC;
+    }
+
+    @media (min-width: 740px) {
+      .process-mascot-frame { width: 236px; }
+    }
+
     .split-body {
       padding: 24px;
       display: flex;
@@ -2802,13 +2872,24 @@
       </div>
     </section>
 
-    <section class="split-panel">
-      <div class="split-media">
-        <img src="team.png" alt="깔끔한 유니폼을 입은 전문 청소 매니저" />
+    <section class="split-panel process-panel" id="process" aria-labelledby="processTitle">
+      <div class="split-media process-media">
+        <figure class="process-mascot">
+          <span class="process-mascot-frame">
+            <picture>
+              <source type="image/webp" srcset="assets/img/mascots/mascot-h-board.webp" />
+              <img src="assets/img/mascots/mascot-h-board.jpg" alt="HG 인더스트리 공식 마스코트 에이치가 공장·창고 청소, 대형 상가 준공, 고압세척·복원, 바닥 왁스 코팅과 010-8120-1031 안내판을 가리키며 소개하는 모습" width="600" height="750" loading="lazy" decoding="async" />
+            </picture>
+          </span>
+          <figcaption>
+            <span class="process-mascot-role">HG 인더스트리 마스코트</span>
+            <strong class="process-mascot-name">에이치</strong>
+          </figcaption>
+        </figure>
       </div>
       <div class="split-body">
         <div class="section-head" style="margin-bottom: 0;">
-          <h2>투명하고 체계적인 진행 과정</h2>
+          <h2 id="processTitle">투명하고 체계적인 진행 과정</h2>
           <p>추가 비용 걱정 없이 정직한 절차로 진행합니다.</p>
         </div>
         <ol class="steps">
