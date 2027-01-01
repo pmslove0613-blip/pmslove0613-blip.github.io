@@ -1752,6 +1752,8 @@
       text-wrap: balance;
     }
 
+    .div-headline .nw { white-space: nowrap; }
+
     .div-mascot {
       flex: 0 0 auto;
       width: 100px;
@@ -1871,6 +1873,9 @@
 
     @media (max-width: 430px) {
       .div-list { grid-template-columns: 1fr; }
+      .div-brand-row { gap: 10px; }
+      .div-brand-en { font-size: 18px; letter-spacing: 0.05em; }
+      .residential .div-brand-en { letter-spacing: 0.04em; }
     }
 
     .div-foot {
@@ -2293,7 +2298,7 @@
             </div>
           </div>
           <div class="div-intro">
-            <p class="div-headline">황금홈케어 · 경력 8년 주거·특수청소 전문 사업부</p>
+            <p class="div-headline">황금홈케어 · 경력 8년 <span class="nw">주거·특수청소</span> 전문 사업부</p>
             <figure class="div-mascot">
               <span class="div-mascot-frame">
                 <picture>
