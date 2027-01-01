@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <meta name="description" content="HG 인더스트리(공장·대형상가)·황금홈케어(입주·상가·특수청소). 전국 출장 무료 상담 010-8120-1031" />
-  <meta name="keywords" content="HG 인더스트리, HG INDUSTRY, 황금홈케어, 대규모 공장 청소, 고압 청소, 산업 진공 청소, 대형 상가·창고 준공청소, 에폭시·바닥 왁스 코팅, 대형 물류창고 청소, 대형 상가 청소, 산업 청소, 전국출장, 전국전지역출장, 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소, 전국 전지역 출장" />
+  <meta name="keywords" content="HG 인더스트리, HG인더스트리, HG INDUSTRY, 황금홈케어, 대규모 공장 청소, 고압 청소, 산업 진공 청소, 대형 상가·창고 준공청소, 에폭시·바닥 왁스 코팅, 대형 물류창고 청소, 대형 상가 청소, 산업 청소, 전국출장, 전국전지역출장, 특수청소, 유품정리, 빈집정리, 쓰레기집청소, 폐기물처리, 입주청소, 이사청소, 상가청소, 준공청소, 업소용주방청소, 전국 전지역 출장, 공장청소, 산업청소, 대형상가청소, 물류창고청소, 외벽고압세척, 바닥왁스코팅, 석재복원, 화재복구, 침수복구, 거주청소, 식당주방청소, 화장실청소, 계단청소, 정기청소, 인테리어청소, 소독, 방역, 해충방역, 청소용역, 청소인력, 전국출장청소" />
   <meta name="robots" content="index, follow" />
   <meta name="naver-site-verification" content="24805502449335139dc663046d21fe8fab4fc718" />
   <meta property="og:type" content="website" />
@@ -2231,6 +2231,176 @@
       .pf-more { padding: 15px 16px; }
       .pf-more a { width: 100%; justify-content: center; }
     }
+
+    /* ===== Fixed consultation CTA dock (모바일 하단 바 · 데스크톱 우측 플로팅 캡슐) ===== */
+    body {
+      padding-bottom: calc(80px + env(safe-area-inset-bottom));
+    }
+
+    .cta-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      background: linear-gradient(180deg, rgba(14, 23, 38, 0.9) 0%, rgba(11, 19, 32, 0.97) 100%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+      backdrop-filter: blur(14px) saturate(140%);
+      box-shadow: 0 -10px 28px rgba(8, 15, 29, 0.3);
+      color-scheme: light only;
+    }
+
+    /* 샴페인 골드 포인트 라인 */
+    .cta-dock::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(198, 156, 58, 0.12) 0%, #C69C3A 22%, #F6E7BC 50%, #C69C3A 78%, rgba(198, 156, 58, 0.12) 100%);
+      pointer-events: none;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 52px;
+      padding: 0 10px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      -webkit-appearance: none;
+      appearance: none;
+      transition: transform 0.12s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .cta-btn:active { transform: scale(0.97); }
+    .cta-btn:focus-visible { outline: 2px solid #F6E7BC; outline-offset: 2px; }
+
+    .cta-ico { flex: 0 0 auto; font-size: 16px; line-height: 1; }
+    .cta-d { display: none; }
+
+    .cta-call {
+      flex: 1.4 1 0;
+      min-width: 0;
+      background: linear-gradient(135deg, #F3DE9F 0%, #E2C06D 42%, #C69C3A 100%);
+      color: #0B1320;
+      border: 1px solid rgba(255, 240, 200, 0.72);
+      box-shadow: 0 8px 20px rgba(198, 156, 58, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    }
+
+    .cta-sms {
+      flex: 1 1 0;
+      min-width: 0;
+      background: linear-gradient(160deg, #162238 0%, #0E1726 100%);
+      color: #F6E7BC;
+      border: 1px solid rgba(226, 192, 109, 0.62);
+      box-shadow: inset 0 1px 0 rgba(226, 192, 109, 0.14);
+    }
+
+    .cta-top {
+      flex: 0 0 auto;
+      width: 52px;
+      padding: 0;
+      background: rgba(22, 34, 56, 0.9);
+      color: #E2C06D;
+      border: 1px solid rgba(226, 192, 109, 0.45);
+      font-size: 19px;
+      letter-spacing: 0;
+    }
+
+    .cta-top .cta-ico { font-size: 18px; }
+
+    @media (hover: hover) {
+      .cta-call:hover { box-shadow: 0 12px 26px rgba(198, 156, 58, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.55); }
+      .cta-sms:hover { background: linear-gradient(160deg, #1B2B46 0%, #131F34 100%); }
+      .cta-top:hover { background: #162238; }
+    }
+
+    @media (max-width: 370px) {
+      .cta-dock { gap: 6px; padding-left: 10px; padding-right: 10px; }
+      .cta-btn { font-size: 12px; padding: 0 8px; }
+      .cta-top { width: 46px; }
+    }
+
+    /* 데스크톱: 우측 하단 세로 캡슐 */
+    @media (min-width: 769px) {
+      body { padding-bottom: 0; }
+      .cta-dock {
+        left: auto;
+        right: 24px;
+        bottom: 24px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        width: 186px;
+        padding: 10px;
+        border-radius: 22px;
+        border: 1px solid rgba(226, 192, 109, 0.42);
+        background: linear-gradient(165deg, rgba(16, 26, 44, 0.94) 0%, rgba(11, 19, 32, 0.97) 100%);
+        box-shadow: 0 18px 42px rgba(8, 15, 29, 0.34), inset 0 1px 0 rgba(226, 192, 109, 0.18);
+      }
+      .cta-dock::before {
+        top: 0;
+        left: 16px;
+        right: 16px;
+        height: 1px;
+        background: linear-gradient(90deg, rgba(226, 192, 109, 0), #E2C06D 32%, #F6E7BC 50%, #E2C06D 68%, rgba(226, 192, 109, 0));
+      }
+      .cta-btn {
+        width: 100%;
+        flex: 0 0 auto;
+        min-height: 46px;
+        padding: 0 12px;
+        border-radius: 13px;
+        font-size: 13.5px;
+        letter-spacing: -0.01em;
+      }
+      .cta-call { min-height: 50px; font-size: 14px; letter-spacing: 0; }
+      .cta-top {
+        min-height: 40px;
+        font-size: 12.5px;
+        font-weight: 700;
+        background: rgba(22, 34, 56, 0.55);
+        border-color: rgba(226, 192, 109, 0.3);
+      }
+      .cta-m { display: none; }
+      .cta-d { display: inline; }
+    }
+
+    /* 중간 폭 데스크톱: 본문을 가리지 않도록 아이콘 전용 컴팩트 캡슐 */
+    @media (min-width: 769px) and (max-width: 1359px) {
+      .cta-dock {
+        right: 14px;
+        bottom: 18px;
+        width: auto;
+        gap: 8px;
+        padding: 8px;
+        border-radius: 18px;
+      }
+      .cta-btn { width: 50px; min-height: 50px; padding: 0; font-size: 19px; }
+      .cta-call { min-height: 50px; font-size: 19px; }
+      .cta-top { min-height: 46px; font-size: 18px; }
+      .cta-txt { display: none; }
+    }
+
+    @media print {
+      .cta-dock { display: none; }
+      body { padding-bottom: 0; }
+    }
   </style>
 </head>
 <body>
@@ -3041,6 +3211,38 @@
       </div>
     </footer>
   </div>
+
+  <!-- 고정 상담 CTA 바: 전화 · 문자 · 맨 위로 -->
+  <nav class="cta-dock" id="ctaDock" aria-label="빠른 상담">
+    <a class="cta-btn cta-call" href="tel:010-8120-1031" aria-label="24시간 전화 상담 010-8120-1031">
+      <span class="cta-ico" aria-hidden="true">📞</span>
+      <span class="cta-txt cta-m">24시간 전화 상담</span>
+      <span class="cta-txt cta-d">010-8120-1031</span>
+    </a>
+    <a class="cta-btn cta-sms" href="sms:010-8120-1031" aria-label="문자 상담 010-8120-1031">
+      <span class="cta-ico" aria-hidden="true">💬</span>
+      <span class="cta-txt">문자 상담</span>
+    </a>
+    <button type="button" class="cta-btn cta-top" id="ctaTop" aria-label="맨 위로">
+      <span class="cta-ico" aria-hidden="true">↑</span><span class="cta-txt cta-d">맨 위로</span>
+    </button>
+  </nav>
+
+  <script>
+    // 고정 CTA 바: 맨 위로 부드럽게 스크롤
+    (function () {
+      var topBtn = document.getElementById('ctaTop');
+      if (!topBtn) return;
+      topBtn.addEventListener('click', function () {
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        try {
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        } catch (e) {
+          window.scrollTo(0, 0);
+        }
+      });
+    })();
+  </script>
 
   <script>
     const serviceCards = document.querySelectorAll('.service-card');
